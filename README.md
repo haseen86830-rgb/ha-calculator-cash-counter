@@ -1,0 +1,1 @@
+# ha-calculator-cash-counter
